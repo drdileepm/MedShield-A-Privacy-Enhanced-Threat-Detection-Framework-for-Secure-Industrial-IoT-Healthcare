@@ -1,0 +1,23 @@
+ganache:
+  rpc_url: http://127.0.0.1:8545
+  chain_id: 1337
+  gas_limit: 6721975
+  gas_price: 20000000000
+
+contracts:
+  data_sharing:
+    name: DataSharing
+    abi_path: src/blockchain/contracts/DataSharing.json
+  edge_identity:
+    name: EdgeIdentity
+    abi_path: src/blockchain/contracts/EdgeIdentity.json
+  alert_logging:
+    name: AlertLogging
+    abi_path: src/blockchain/contracts/AlertLogging.json
+  payment_reward:
+    name: PaymentReward
+    abi_path: src/blockchain/contracts/PaymentReward.json
+
+encryption:
+  aes_key_size: 256
+  rsa_key_size: 2048

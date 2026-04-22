@@ -1,0 +1,14 @@
+providers:
+  pinata:
+    api_url: https://api.pinata.cloud
+    gateway: https://gateway.pinata.cloud/ipfs/
+  infura:
+    api_url: https://ipfs.infura.io:5001
+    gateway: https://infura-ipfs.io/ipfs/
+  filebase:
+    api_url: https://api.filebase.io/v1/ipfs
+    gateway: https://ipfs.filebase.io/ipfs/
+
+default_provider: pinata
+timeout_seconds: 30
+max_retries: 3

@@ -1,0 +1,70 @@
+dataset:
+  raw_path: data/raw/
+  processed_path: data/processed/
+  selected_features:
+    - pkSeqID
+    - proto
+    - saddr
+    - sport
+    - daddr
+    - dport
+    - seq
+    - stddev
+    - N_IN_Conn_P_SrcIP
+    - min
+  test_size: 0.25
+  random_state: 42
+
+smote:
+  normal_target: 5300
+  theft_target: 2065
+  random_state: 42
+
+beta_vae:
+  hidden_layers: [50, 25]
+  latent_dim: 25
+  beta: 0.0001
+  batch_size: 50
+  epochs: 20
+  learning_rate: 0.005
+  activation: elu
+  optimizer: nadam
+  l1_reg: 1.0e-7
+
+beta_cvae:
+  hidden_layers: [64, 32]
+  latent_dim: 32
+  beta: 0.01
+  batch_size: 64
+  epochs: 20
+  learning_rate: 0.001
+  activation: elu
+  optimizer: nadam
+  l1_reg: 1.0e-5
+
+autoencoder:
+  hidden_layers: [64, 32]
+  latent_dim: 32
+  batch_size: 64
+  epochs: 20
+  learning_rate: 0.001
+  activation: elu
+  optimizer: nadam
+  l1_reg: 1.0e-5
+
+meta_ensemble:
+  n_estimators: 47
+  max_depth: 37
+  max_features: 0.5
+  random_state: 42
+  n_jobs: -1
+
+distributed_training:
+  n_workers: 4
+  master_host: localhost
+  master_port: 9000
+
+outputs:
+  model_dir: outputs/models/
+  results_dir: outputs/results/
+  figures_dir: outputs/figures/

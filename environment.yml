@@ -1,0 +1,26 @@
+name: medshield
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9.16
+  - pip
+  - numpy=1.24.3
+  - pandas=2.0.3
+  - matplotlib=3.7.2
+  - seaborn=0.12.2
+  - scikit-learn=1.3.0
+  - scipy=1.11.2
+  - tqdm=4.66.1
+  - jupyterlab
+  - pip:
+      - tensorflow==2.12.2
+      - imbalanced-learn==0.11.0
+      - web3==6.5.0
+      - ipfshttpclient==0.8.0a2
+      - requests==2.31.0
+      - pyyaml==6.0.1
+      - python-dotenv==1.0.0
+      - cryptography==41.0.3
+      - py-solc-x==1.1.1
+      - joblib==1.3.2
